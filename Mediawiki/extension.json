@@ -1,6 +1,6 @@
 {
 	"name": "JOFavorites",
-	"version": "1.0.3",
+	"version": "1.0.4",
 	"author": [
 		"JEan-Luc Tryoen"
 	],
@@ -23,7 +23,7 @@
 		}
 	},
 	"ResourceFileModulePaths": {
-		"localBasePath": "libfavorites/media",
+		"localBasePath": "media",
 		"remoteExtPath": "JOFavorites/media"
 	},
 	"ResourceModules": {
@@ -43,7 +43,7 @@
 	},
 
 	"AutoloadNamespaces": {"MediaWiki\\Extension\\JOFavorites\\": "includes/",
-		"JLTRY\\LibFavorites\\": "libfavorites/src/"
+		"JLTRY\\LibFavorites\\": "lib/"
 	},
 	"AutoloadClasses": {
 		"FavoritesHooks": "includes/FavoritesHooks.php",

@@ -1,7 +1,7 @@
-VERSION = "1.0.6"
-MEDIAWIKIVERSION = "1.0.6"
+VERSION = "1.0.7"
+MEDIAWIKIVERSION = "1.0.4"
 DRUPALVERSION = "1.0.2"
-WORDPRESSVERSION = "1.0.2"
+WORDPRESSVERSION = "1.0.3"
 PACKAGE = pkg_jofavorites
 ZIPFILE = $(PACKAGE)-$(VERSION).zip
 MEDIAWIKIZIPFILE = mediawiki_jofavorites-$(MEDIAWIKIVERSION).zip
@@ -26,6 +26,9 @@ EXTRAS = libfavorites
 ZIPS = $(INSTALLS:=.zip) $(EXTRAS:=.zip)
 
 all : $(ZIPS) $(ZIPFILE) fixsha $(MEDIAWIKIZIPFILE) $(DRUPALZIPFILE) $(WORDPRESSZIPFILE)
+wiki : $(MEDIAWIKIZIPFILE)
+drupal : $(DRUPALZIPFILE)
+wordpress : $(WORDPRESSZIPFILE)
 
 %.zip:
 	@echo "-------------------------------------------------------"
@@ -47,19 +50,19 @@ $(MEDIAWIKIZIPFILE):
 	@echo "Creating zip file for: $@"
 	@echo "root:" $(ROOT)
 	@rm -f ../$@
-	@(cd $(ROOT)/Mediawiki;ln -sf $(ROOT)/libfavorites ;zip -r ../$@ * $(ZIPIGNORES))
+	@(cd $(ROOT)/Mediawiki;rm -f lib media;ln -sr $(ROOT)/libfavorites/src lib;ln -sr $(ROOT)/libfavorites/media ;zip -r ../$@ * $(ZIPIGNORES))
 
 $(DRUPALZIPFILE):
 	@echo "-------------------------------------------------------"
 	@echo "Creating zip file for: $@"
 	@rm -f ../$@
-	@(cd $(ROOT)/drupal; zip -r ../$@ * $(ZIPIGNORES))
+	@(cd $(ROOT)/drupal; rm -f lib media;ln -sr $(ROOT)/libfavorites/src lib;ln -sr $(ROOT)/libfavorites/media; zip -r ../$@ * $(ZIPIGNORES))
 
 $(WORDPRESSZIPFILE):
 	@echo "-------------------------------------------------------"
 	@echo "Creating zip file for: $@"
 	@rm -f ../$@
-	@(cd $(ROOT)/wordpress;ln -sf $(ROOT)/libfavorites/media; zip -r ../$@ * $(ZIPIGNORES))
+	@(cd $(ROOT)/wordpress;rm -f lib media;ln -sr $(ROOT)/libfavorites/src lib;ln -sr $(ROOT)/libfavorites/media; zip -r ../$@ * $(ZIPIGNORES))
 
 
 

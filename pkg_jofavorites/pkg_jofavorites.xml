@@ -2,8 +2,8 @@
 <extension type="package" version="4.0" method="upgrade">
 	<name>PKG_JOFAVORITES</name>
 	<packagename>jofavorites</packagename>
-	<version>1.0.6</version>
-	<creationDate>November 13, 2026</creationDate>
+	<version>1.0.7</version>
+	<creationDate>December  2, 2026</creationDate>
 	<copyright>(C) 2007-2026 JL Tryoen. All rights reserved.</copyright>
 	<license>http://www.gnu.org/licenses/gpl-3.0.html GNU/GPL</license>
 	<author>J.L. Tryoen</author>

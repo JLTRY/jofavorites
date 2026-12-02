@@ -126,6 +126,9 @@ class JOFavorites extends CMSPlugin implements SubscriberInterface
     private function readsync($_params, &$content)
     {
         Log::add('favorites:readsync', Log::WARNING, 'jofavorites');
+        /*if (!function_exists('JLTRY\\LibFavorites\\ReadSync::readsync')) {
+            throw new \RuntimeException('The installed JLTRY Favorites library does not expose JLTRY\\LibFavorites\\readsync().');
+        }*/
         return ReadSync::readsync($_params, $content);
     }
 

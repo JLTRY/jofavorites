@@ -1,10 +1,10 @@
 <?php
 namespace Drupal\shortcode_favorites\Plugin\Shortcode;
 define ('_JEXEC', 1);
-require_once(dirname(__FILE__) . "/../../../lib/readsync.body.php");
+require_once(dirname(__FILE__) . "/../../../lib/autoloader.php");
 use Drupal\Core\Language\Language;
 use Drupal\shortcode\Plugin\ShortcodeBase;
-
+use JLTRY\LibFavorites\ReadSync;
 
 
 /**
@@ -34,8 +34,8 @@ class FavoritesShortcode extends ShortcodeBase {
 	// Filter away empty attributes.
     $attributes = array_filter($attributes);
 	$content = "";
-    $attributes['jsonfile'] = realpath(dirname(__FILE__) . "/../../../../../../joomla_6.0/files/jofavorites/bookmarks.home2.json");
-	readsync($attributes, $content);
+    $attributes['jsonfile'] = realpath(DRUPAL_ROOT . "/../joomla_6.0/files/jofavorites/bookmarks.home2.json");
+	ReadSync::readsync($attributes, $content);
 
 	// Build element attributes to be used in twig.
     $element_attributes = [

@@ -6,10 +6,10 @@
 		<element>pkg_jofavorites</element>
 		<type>package</type>
 		<client>site</client>
-		<version>1.0.6</version>
+		<version>1.0.7</version>
 		<infourl title="JO's Favorites">https://github.com/JLTRY/jofavorites/</infourl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://github.com/JLTRY/jofavorites/releases/download/v1.0.6/pkg_jofavorites-1.0.6.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://github.com/JLTRY/jofavorites/releases/download/v1.0.7/pkg_jofavorites-1.0.7.zip</downloadurl>
 		</downloads>
 		<tags>
 			<tag>Stable</tag>
@@ -18,8 +18,8 @@
 		<maintainerurl>https://github.com/JLTRY/jofavorites</maintainerurl>
 		<php_minimum>8.0</php_minimum>
 		<targetplatform name="joomla" version="(4\.[01234]|5\.[01234]|6\.[01])"/>
-		<sha256>2BDC58C50BD99D7086EFC8F38C1EA3A86970888C3FCDDB5EFF7370D127EAB74C</sha256>
-		<sha384>F880B9DE2BE8A2AF39E344B48CE51F283BE693309EB5841B52D2EBAF44C81F1E73593ECC2D127A2806440E4595B2D61E</sha384>
-		<sha512>FFB72445BB8E146EC77413FBD41B91DA64149717CF47D011D5033780A7042E93474D19399510B5D715897121C0BD598E997DB0A5C47DD73492D744EA848E3E24</sha512>
+		<sha256>F1ED4279C9B642BD363EAFB2533B7F4CC63E9D580C13CE54CBD0B6EC1840707D</sha256>
+		<sha384>34A2BF93BF12D6BC28C572909735CD82C3D2D4550C5048CA31A7E2C44988E68A0E47987B4B62A357DCA497A21EA15DD2</sha384>
+		<sha512>7E59F268683CC8075F42115AA786EF0472B95C442E949172AB270D1A5107BFE1C86350AA7E3DD3DD6A2418F28BAA00AFB4D2486DADF6A8835F6191F20DF4DC57</sha512>
 	</update>
 </updates>
